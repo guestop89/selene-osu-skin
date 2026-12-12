@@ -2,7 +2,7 @@
 
 [**Télécharger SELENE V2.1.osk**](downloads/SELENE-V2.1.osk)
 
-Ouvre le fichier dans osu! puis sélectionne **SELENE V2.1**. Les cercles et les départs de sliders affichent le numéro du combo. Les ailes animées restent visibles pendant le suivi du slider.
+Ouvre le fichier dans osu! puis sélectionne **SELENE V2.1**. Les cercles et les départs de sliders affichent le numéro du combo en blanc. Un dégradé pastel passe du cyan à la lavande, au rose et au pêche sur chaque anneau. Les ailes animées restent visibles pendant le suivi du slider.
 
 Dans **osu!lazer**, joue en mode osu! avec le HUD du skin activé. Les PP évoluent en direct au-dessus du combo, en bas à gauche. Le [compteur natif](https://github.com/ppy/osu/blob/master/osu.Game/Skinning/LegacyPerformancePointsCounter.cs) utilise les mêmes chiffres que le score. Les deux utilisent donc Grenze Gotisch Bold. Dans **osu!stable**, la numérotation fonctionne sans compteur de PP intégré.
 
@@ -10,7 +10,7 @@ Dans **osu!lazer**, joue en mode osu! avec le HUD du skin activé. Les PP évolu
 
 *Aperçu hors jeu avec des valeurs d’exemple. L’import et le positionnement en partie restent à confirmer.*
 
-Pour reconstruire la version 2.1 à partir de la 2.0, installe Python 3, Pillow avec FreeType et ImageMagick 7. Télécharge [Grenze Gotisch](https://github.com/google/fonts/tree/main/ofl/grenzegotisch) puis lance `python sources/build-2.1.py "GrenzeGotisch[wght].ttf"` depuis la racine du dépôt.
+Pour reconstruire la version 2.1 à partir de la 2.0, installe Python 3 et Pillow avec FreeType. Télécharge [Grenze Gotisch](https://github.com/google/fonts/tree/main/ofl/grenzegotisch) puis lance `python sources/build-2.1.py "GrenzeGotisch[wght].ttf"` depuis la racine du dépôt.
 
 ---
 

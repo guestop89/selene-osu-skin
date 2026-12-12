@@ -1,6 +1,6 @@
-"""Python 3, Pillow with FreeType, ImageMagick 7. Pass the path to GrenzeGotisch[wght].ttf."""
+"""Python 3, Pillow with FreeType. Pass the path to GrenzeGotisch[wght].ttf."""
 import json
-import subprocess
+import math
 import sys
 from io import BytesIO
 from pathlib import Path
@@ -26,20 +26,45 @@ hud["DrawableInfo"]["osu"].append({
 })
 write_json("MainHUDComponents.json", hud)
 release = json.loads(files["release.json"])
-release.update(version="2.1", name="SELENE V2.1", changes="Cercles numérotés et compteur de PP dans osu!lazer", score_font="Grenze Gotisch Bold")
+release.update(version="2.1", name="SELENE V2.1", changes="Cercles numérotés multicolores et compteur de PP dans osu!lazer", score_font="Grenze Gotisch Bold")
 write_json("release.json", release)
 
+def png(image):
+    buf = BytesIO()
+    image.save(buf, "PNG")
+    return buf.getvalue()
+
+
+def pastel_ring():
+    # Coordinates in SD pixels. Supersample the two concentric strokes.
+    palette = [(117, 222, 232), (151, 174, 255), (196, 146, 242),
+               (245, 153, 200), (255, 197, 149), (149, 226, 204)]
+    canvas = Image.new("RGBA", (1024, 1024))
+    pixels = canvas.load()
+    for y in range(1024):
+        for x in range(1024):
+            dx, dy = x - 511.5, y - 511.5
+            radius = math.hypot(dx, dy) / 8
+            if not (56 <= radius < 60 or 53 <= radius < 54):
+                continue
+            phase = ((math.atan2(dy, dx) / math.tau + 0.375) % 1) * len(palette)
+            i = int(phase)
+            t = phase - i
+            a, b = palette[i], palette[(i + 1) % len(palette)]
+            rgb = tuple(round(u + (v - u) * t) for u, v in zip(a, b))
+            pixels[x, y] = (*rgb, 255 if radius >= 56 else 150)
+    return canvas
+
+
+outline_hd = pastel_ring()
 font = ImageFont.truetype(sys.argv[1], 160)
 font.set_variation_by_axes([700])
 for scale, suffix in [(1, ".png"), (2, "@2x.png")]:
-    def ring(draw):
-        return subprocess.check_output(["magick", "-size", "1024x1024", "xc:none",
-            "-fill", "none", "-draw", draw, "-resize", f"{128*scale}x{128*scale}", "PNG32:-"])
-    outline = ring("stroke '#f9faff' stroke-width 32 circle 511.5,511.5 975.5,511.5 "
-                   "stroke '#e7e2ff88' stroke-width 8 circle 511.5,511.5 939.5,511.5")
+    size = (128 * scale,) * 2
+    outline = png(outline_hd.resize(size, Image.Resampling.LANCZOS))
     for prefix in ("hitcircleoverlay", "sliderstartcircleoverlay"):
         files[prefix + suffix] = outline
-    files["sliderb-spec" + suffix] = ring("stroke none circle 511,511 512,511")
+    files["sliderb-spec" + suffix] = png(Image.new("RGBA", size))
 
     for label in [*'0123456789', 'pp']:
         unit = label == 'pp'
