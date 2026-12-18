@@ -1,3 +1,9 @@
+## SELENE 2.0 — osu! skin with animated slider wings
+
+A custom osu! skin with white rings, translucent dark centers, multicolor prisms, a pearly cursor, and animated slider wings. Includes an .osk download, previews, and reconstruction sources. Uses the legacy skin format for osu!stable and osu!lazer, with different menu and HUD targets. In-client import and gameplay validation are still pending; the GIF below is a simulation, not gameplay footage. Independent project, not affiliated with osu!.
+
+[Preview website](https://guestop89.github.io/selene-osu-skin/) · [Download .osk](https://github.com/guestop89/selene-osu-skin/raw/refs/heads/main/downloads/SELENE-V2.0.osk) · [Report compatibility feedback](https://github.com/guestop89/selene-osu-skin/issues)
+
 <p align="center"><img src="favicon.svg" width="48" alt="SELENE"></p>
 <h1 align="center">SELENE 2.0</h1>
 <p align="center">La nuit, en rythme. Un skin osu! personnalisé pour AzuRT.</p>
