@@ -1,4 +1,29 @@
-# SELENE 2.1 · AzuRT
+# SELENE 2.2.1 · AzuRT
+
+[**Télécharger SELENE V2.2.1.osk**](downloads/SELENE-V2.2.1.osk) · [Signaler un problème](https://github.com/guestop89/selene-osu-skin/issues)
+
+Ouvre le fichier dans osu! et sélectionne **SELENE V2.2.1**. Dans osu!lazer, active le HUD du skin pour afficher les PP en bas à gauche en mode osu!.
+
+![Aperçu de la barre lavande, des anneaux pastel, de l’orbe blanche et des jugements de SELENE](assets/v221.png)
+
+*Simulation hors jeu. L’import dans osu!lazer a été vérifié.*
+
+- La barre de vie lavande passe de 214 × 2 à 412 × 8 pixels en résolution standard. L’ornement original et la signature AzuRT encadrent la jauge lumineuse.
+- Le curseur prend la forme d’une orbe blanche à lumière diffuse, suivie d’une fine traînée violette.
+- Les « :3 » animés indiquent un 100 en vert menthe et un 50 en bleu. Une croix rose indique un raté.
+- Les anneaux multicolores, les chiffres blancs, les ailes animées et le compteur gothique sont conservés. Les coordonnées du HUD ont été corrigées pour lazer.
+
+## Build 2.2.1
+
+Install Python 3, NumPy and Pillow with FreeType, then download [Z003 Medium Italic](https://github.com/ArtifexSoftware/urw-base35-fonts/blob/master/fonts/Z003-MediumItalic.otf). Run the following command from the repository root with the font file in that directory.
+
+```sh
+python sources/build-2.2.1.py downloads/SELENE-V2.1.osk downloads/SELENE-V2.2.1.osk Z003-MediumItalic.otf sources/SELENE-V2.0-sources.zip
+```
+
+## Versions précédentes
+
+### SELENE 2.1 · AzuRT
 
 [**Télécharger SELENE V2.1.osk**](downloads/SELENE-V2.1.osk)
 
@@ -13,6 +38,12 @@ Dans **osu!lazer**, joue en mode osu! avec le HUD du skin activé. Les PP évolu
 Pour reconstruire la version 2.1 à partir de la 2.0, installe Python 3 et Pillow avec FreeType. Télécharge [Grenze Gotisch](https://github.com/google/fonts/tree/main/ofl/grenzegotisch) puis lance `python sources/build-2.1.py "GrenzeGotisch[wght].ttf"` depuis la racine du dépôt.
 
 ---
+
+## SELENE 2.0 — osu! skin with animated slider wings
+
+A custom osu! skin with white rings, translucent dark centers, multicolor prisms, a pearly cursor, and animated slider wings. Includes an .osk download, previews, and reconstruction sources. Uses the legacy skin format for osu!stable and osu!lazer, with different menu and HUD targets. In-client import and gameplay validation are still pending; the GIF below is a simulation, not gameplay footage. Independent project, not affiliated with osu!.
+
+[Preview website](https://guestop89.github.io/selene-osu-skin/) · [Download .osk](https://github.com/guestop89/selene-osu-skin/raw/refs/heads/main/downloads/SELENE-V2.0.osk) · [Report compatibility feedback](https://github.com/guestop89/selene-osu-skin/issues)
 
 <p align="center"><img src="favicon.svg" width="48" alt="SELENE"></p>
 <h1 align="center">SELENE 2.0</h1>
