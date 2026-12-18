@@ -1,19 +1,8 @@
 # SELENE 2.3 · Mizuki
 
-[**Télécharger le kit de création hors ligne**](downloads/SELENE-V2.3-Kit.zip?raw=1) · [Code source](sources/mizuki/selene.py) · [Signaler un problème](https://github.com/guestop89/selene-osu-skin/issues)
+[**Télécharger SELENE V2.3 – Mizuki (.osk)**](https://raw.githubusercontent.com/guestop89/selene-osu-skin/main/downloads/SELENE-V2.3-Mizuki.osk)
 
-Créez **SELENE V2.3 - Mizuki** avec votre copie de *mizuki akiyama!* de **Sleepy + Aristia + Various**. Le kit inclut SELENE 2.2.1 et reprend dans votre fichier Mizuki l’orbe blanche, la traînée en points et 52 sons. Les anneaux pastel, la jauge lavande, la signature AzuRT, les « :3 » et les PP gothiques restent en place.
-
-## Installation
-
-1. Extrayez le ZIP du kit. Il faut Python 3.9 ou plus récent, sans paquet supplémentaire.
-2. Placez votre fichier Mizuki `.osk` à côté de `selene.py`.
-3. Sous Windows, lancez `Construire.cmd`. Sous macOS ou Linux, ouvrez un terminal dans ce dossier et lancez `python3 selene.py`.
-4. Ouvrez `SELENE-V2.3-Mizuki.osk` dans osu! puis sélectionnez **SELENE V2.3 - Mizuki**.
-
-Si Mizuki est déjà installé sous Linux avec osu!lazer, vous pouvez aussi lancer `python3 selene.py "$HOME/.local/share/osu/files"` dans le dossier du kit. Le programme lit les fichiers nécessaires sans toucher à la base de données du jeu.
-
-Le traitement se fait sur votre machine. Le kit contient les empreintes des ressources de Mizuki. Il vérifie les 54 ressources locales et le contenu des 1 229 fichiers produits avant d’écrire le skin. Une édition incompatible est signalée. [Guide détaillé](sources/mizuki/LISEZ-MOI.txt) · [Empreintes des téléchargements](downloads/SHA256SUMS.txt)
+Ouvre le fichier dans osu! et sélectionne **SELENE V2.3 - Mizuki**.
 
 ## Versions précédentes
 
@@ -109,3 +98,5 @@ L’intégrité de l’archive, les PNG SD/HD, la conservation des 99 sons et de
 Personnalisation pour AzuRT. Ornements retravaillés depuis une référence fournie avec image_gen, puis intégrés et animés dans les ressources du skin. Les motifs constituent une interprétation de la référence. Signature en Z003 et combo en Google Sans, rasterisés en PNG. Aucun fichier de police n’est redistribué. Les contenus tiers conservent leurs crédits respectifs. Pas d’affiliation officielle avec osu!.
 
 [SELENE V1.3 Glow](downloads/SELENE-V1.3-Glow.osk) · [Ribbon Edition](downloads/SELENE-Ribbon.osk)
+
+**Crédits de la V2.3** · Le curseur, sa traînée et les 52 sons proviennent du skin *mizuki akiyama!* de **Sleepy + Aristia + Various**.
