@@ -1,0 +1,34 @@
+SELENE 2.3 – Mizuki  /  AzuRT
+
+Le kit fonctionne hors ligne avec Python 3.9 ou plus récent. La base SELENE
+2.2.1 est incluse. Utilisez votre propre copie de « mizuki akiyama! »
+par Sleepy + Aristia + Various.
+
+1. Extrayez tout le ZIP dans un dossier accessible en écriture.
+2. Placez le .osk de Mizuki dans ce dossier, à côté de selene.py.
+3. Lancez le programme depuis ce dossier.
+
+   Windows       Double-cliquez sur Construire.cmd ou lancez py -3 selene.py
+   macOS/Linux   Lancez python3 selene.py dans un terminal
+
+4. Ouvrez SELENE-V2.3-Mizuki.osk dans osu! et choisissez SELENE V2.3 - Mizuki.
+   Dans lazer, gardez le HUD du skin activé pour voir les PP en mode osu!.
+
+Vous pouvez aussi fournir un chemin. Par exemple, sous Linux avec osu!lazer
+et le skin Mizuki déjà installé, exécutez depuis le dossier du kit
+
+    python3 selene.py "$HOME/.local/share/osu/files"
+
+Le programme accepte un .osk, un .zip, un dossier de skin décompressé ou le
+dossier files de lazer. Il vérifie les empreintes des 52 sons et des deux
+images, puis le nom et le contenu de chacun des 1 229 fichiers produits.
+Si une ressource est différente, vérifiez l'édition de Mizuki utilisée.
+
+Le programme ne contacte aucun serveur et ne modifie aucun fichier du jeu.
+Le fichier produit reste sur votre machine. Si la destination existe avec
+un contenu différent, utilisez par exemple l'option -o "Ma copie.osk".
+
+L'empreinte SHA-256 de l'archive de référence est
+267633e2543abbd247b36813e98de63f85d520f3c46b83dc23ca469369bbf738
+La compression ZIP peut varier selon la version de zlib sans changement
+du contenu vérifié. Aucun son ni curseur de Mizuki n'est fourni dans le kit.
