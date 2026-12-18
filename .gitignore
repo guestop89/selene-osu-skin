@@ -1,3 +1,9 @@
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Local inputs and generated skins
+/sources/mizuki/*.osk
+/sources/mizuki/*.zip
+SELENE-V2.3-Mizuki.osk
+__pycache__/

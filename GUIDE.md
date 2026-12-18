@@ -1,3 +1,9 @@
+# SELENE 2.3 · Mizuki
+
+[Créer le skin hors ligne](sources/mizuki/LISEZ-MOI.txt) · [Kit complet avec la base SELENE 2.2.1](downloads/SELENE-V2.3-Kit.zip)
+
+Pour reconstruire le kit depuis le dépôt, exécutez `python3 sources/mizuki/package.py`. Pour créer votre skin directement depuis le dépôt, exécutez `python3 sources/mizuki/selene.py "chemin/vers/Mizuki.osk"`. Le résultat se trouve dans `sources/mizuki/`.
+
 # SELENE 2.0
 
 Télécharger SELENE-V2.0.osk, ouvrir le fichier dans osu!, puis choisir **SELENE V2.0** dans les options de skin.

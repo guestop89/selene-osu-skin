@@ -1,3 +1,7 @@
+# SELENE 2.3 · Mizuki
+
+Le kit assemble la base 2.2.1 et les 54 ressources vérifiées de la copie locale de *mizuki akiyama!* de Sleepy + Aristia + Various. L’orbe blanche et sa traînée remplacent le curseur nacré. Les 52 sons de Mizuki rejoignent les 53 sons conservés de SELENE. Le kit ne distribue pas les fichiers de Mizuki.
+
 # SELENE 2.0
 
 Une nouvelle édition complète de SELENE pour AzuRT.

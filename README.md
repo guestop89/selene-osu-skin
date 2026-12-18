@@ -1,4 +1,23 @@
-# SELENE 2.2.1 · AzuRT
+# SELENE 2.3 · Mizuki
+
+[**Télécharger le kit de création hors ligne**](downloads/SELENE-V2.3-Kit.zip?raw=1) · [Code source](sources/mizuki/selene.py) · [Signaler un problème](https://github.com/guestop89/selene-osu-skin/issues)
+
+Créez **SELENE V2.3 - Mizuki** avec votre copie de *mizuki akiyama!* de **Sleepy + Aristia + Various**. Le kit inclut SELENE 2.2.1 et reprend dans votre fichier Mizuki l’orbe blanche, la traînée en points et 52 sons. Les anneaux pastel, la jauge lavande, la signature AzuRT, les « :3 » et les PP gothiques restent en place.
+
+## Installation
+
+1. Extrayez le ZIP du kit. Il faut Python 3.9 ou plus récent, sans paquet supplémentaire.
+2. Placez votre fichier Mizuki `.osk` à côté de `selene.py`.
+3. Sous Windows, lancez `Construire.cmd`. Sous macOS ou Linux, ouvrez un terminal dans ce dossier et lancez `python3 selene.py`.
+4. Ouvrez `SELENE-V2.3-Mizuki.osk` dans osu! puis sélectionnez **SELENE V2.3 - Mizuki**.
+
+Si Mizuki est déjà installé sous Linux avec osu!lazer, vous pouvez aussi lancer `python3 selene.py "$HOME/.local/share/osu/files"` dans le dossier du kit. Le programme lit les fichiers nécessaires sans toucher à la base de données du jeu.
+
+Le traitement se fait sur votre machine. Le kit contient les empreintes des ressources de Mizuki. Il vérifie les 54 ressources locales et le contenu des 1 229 fichiers produits avant d’écrire le skin. Une édition incompatible est signalée. [Guide détaillé](sources/mizuki/LISEZ-MOI.txt) · [Empreintes des téléchargements](downloads/SHA256SUMS.txt)
+
+## Versions précédentes
+
+### SELENE 2.2.1 · AzuRT
 
 [**Télécharger SELENE V2.2.1.osk**](downloads/SELENE-V2.2.1.osk) · [Signaler un problème](https://github.com/guestop89/selene-osu-skin/issues)
 
@@ -13,15 +32,13 @@ Ouvre le fichier dans osu! et sélectionne **SELENE V2.2.1**. Dans osu!lazer, ac
 - Les « :3 » animés indiquent un 100 en vert menthe et un 50 en bleu. Une croix rose indique un raté.
 - Les anneaux multicolores, les chiffres blancs, les ailes animées et le compteur gothique sont conservés. Les coordonnées du HUD ont été corrigées pour lazer.
 
-## Build 2.2.1
+#### Build 2.2.1
 
 Install Python 3, NumPy and Pillow with FreeType, then download [Z003 Medium Italic](https://github.com/ArtifexSoftware/urw-base35-fonts/blob/master/fonts/Z003-MediumItalic.otf). Run the following command from the repository root with the font file in that directory.
 
 ```sh
 python sources/build-2.2.1.py downloads/SELENE-V2.1.osk downloads/SELENE-V2.2.1.osk Z003-MediumItalic.otf sources/SELENE-V2.0-sources.zip
 ```
-
-## Versions précédentes
 
 ### SELENE 2.1 · AzuRT
 
